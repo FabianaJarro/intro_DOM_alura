@@ -1,0 +1,48 @@
+DOM= Documets objects module (arvores de modulos (nós de vários elementos))
+é uma forma padronizada de representar e interagir com objetos em documentos HTML e XML.
+
+No inspecionar:
+- tipo pra pegar um botao do html. document.querySelector('button) (precisa estar dentro de aspas por conta do html (string_))
+quando a gente usa isso, e passa uma tag do html, o coiso vai passar por todo o html e mostra-los
+document.querySelectorAll('button) (retorna uma array (load list) com os quatro elemnetos(do referido site))
+
+
+document.querySelector('.app__card-button--curto') //tem que usar o ponto se for classe
+quanfo a gente passa um parametro, no nosso caso a classe né, mas tbm se for uma div # e pra outra coisa se usa colchetes
+
+document.getElementsByClassName('app__card-button--curo')
+//não coloca ponto pq já tem o classe
+
+referir por id:
+document.getElementById('start-pause')
+
+//no final da tag head (mo html) //é importante usar o defer
+    <script src="./script.js" defer ></script>
+
+
+.addEventListener
+
+aquela duvida de porque não pegamos o valor inteiro da classe é pq simplesmente são duas classes KKKKKKKKkkk
+as classes são separadas por espaço
+
+
+hasAttribute:
+O método hasAttribute é usado para verificar se um elemento possui um atributo 
+específico. Ele recebe um argumento, que é o nome do atributo que queremos 
+verificar. O método retornará true se o atributo existir e false se o atributo 
+não estiver presente. Vejamos um exemplo:
+
+const link = document.getElementById('meuLink');
+const temHref = link.hasAttribute('href');
+console.log(temHref); // Saída: true
+
+
+removeAttribute:
+usado para remover um atributo específico de um elemento HTML. Ele recebe 
+um argumento, que é o nome do atributo que desejamos remover. Por exemplo:
+
+// HTML: <img src="imagem.jpg" alt="Imagem de exemplo" id="minhaImagem">
+
+
+const imagem = document.getElementById('minhaImagem');
+imagem.removeAttribute('alt');
