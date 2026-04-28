@@ -46,3 +46,9 @@ um argumento, que é o nome do atributo que desejamos remover. Por exemplo:
 
 const imagem = document.getElementById('minhaImagem');
 imagem.removeAttribute('alt');
+
+
+_________________________ do index 
+block element modifier
+_________________________
+
