@@ -9,6 +9,8 @@ const titulo = document.querySelector('.app__title')
 const botoes = document.querySelectorAll('.app__card-button')
 const musicaFocoInput = document.getElementById('alternar-musica');
 const musica = new Audio('./sons/luna-rise-part-one.mp3')
+
+let tempoDecorridoEmSegundos= 5
 //esa uttlima vais ser um objeto de js do tipo audio
 //readfile
 //No entanto, esse método deve ser usado apenas quando o arquivo for efetivamente utilizado durante a execução das nossas funções e métodos.
@@ -21,7 +23,6 @@ const musica = new Audio('./sons/luna-rise-part-one.mp3')
 //#pra  ID
 
 // const timerBt=document.getElementById('start-pause')
-
 focoBt.addEventListener('click', () => {
     alterarContexto('foco')
     focoBt.classList.add('active')
@@ -73,8 +74,13 @@ musicaFocoInput.addEventListener('change', () => {
     } else {
         musica.pause()
     }
+    musica.loop=true
 })
 
+const contagemRegressiva=()=>{
+    tempoDecorridoEmSegundos-=1;
+    console.log("ooooo")
+}
 
 
 //evento de alteração (change). Esse é o evento que normalmente usamos ao trabalhar com inputs do tipo checkbox, para alternar entre true e false
